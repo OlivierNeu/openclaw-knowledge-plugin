@@ -13,6 +13,7 @@ interface GeminiEmbeddingResponse {
   embedding: { values: number[] };
 }
 
+// docref: openclaw-knowledge-plugin#source.pgvector
 /**
  * Embed a text query via Gemini Embedding 2 Preview.
  * Uses the same model as n8n document ingestion so that query vectors and

@@ -902,6 +902,22 @@ Automation*, then add it under GitHub repo *Settings → Secrets and variables
 
 ---
 
+## Reference documentation
+
+[`docs/reference.md`](docs/reference.md) describes what the plugin does and maps
+each documented element to the code that implements it.
+
+When changing behaviour:
+
+- update `docs/reference.md` first, and declare any new element in its
+  "Reference implementation" table;
+- mark the implementing code with a `docref` comment carrying the element
+  identifier;
+- run `python3 tools/docrefs.py sync`, then `python3 tools/docrefs.py check`,
+  before pushing.
+
+---
+
 ## Troubleshooting
 
 | Symptom | Cause | Solution |

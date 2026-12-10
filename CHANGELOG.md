@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Documentation
+
+- Add the implementation reference (`docs/reference.md`), `docref` comment
+  markers in `src/` and the `tools/docrefs.py` consistency check. No runtime
+  change.
+- `package.json#files` now lists `docs/atrium-integration.md` instead of the
+  whole `docs/` directory, so the published package content is unchanged.
+
 ## [4.1.0] - 2026-09-28
 
 ### Changed — an agent's `sources` no longer doubles as its allowlist

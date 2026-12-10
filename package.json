@@ -28,7 +28,7 @@
   "files": [
     "dist",
     "openclaw.plugin.json",
-    "docs",
+    "docs/atrium-integration.md",
     "README.md",
     "CHANGELOG.md",
     "LICENSE"

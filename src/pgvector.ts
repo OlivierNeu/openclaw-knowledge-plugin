@@ -24,6 +24,7 @@ const SEARCH_SQL = `SELECT file_name, mime_type, text, file_id, source, owner,
        ORDER BY embedding::halfvec(3072) <=> $1::halfvec(3072)
        LIMIT $3`;
 
+// docref: openclaw-knowledge-plugin#source.pgvector
 /**
  * Search a single collection in `knowledge_vectors` using cosine similarity.
  *

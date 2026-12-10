@@ -415,6 +415,7 @@ export interface ResolvePolicyParams {
   consumeOneShot: boolean;
 }
 
+// docref: openclaw-knowledge-plugin#control-plane.policy
 /** Resolve the effective policy for one turn and the state to write back. */
 export function resolveEffectivePolicy(params: ResolvePolicyParams): PolicyResolution {
   const { config, agentId, now, runId } = params;

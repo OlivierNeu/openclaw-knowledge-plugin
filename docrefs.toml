@@ -1,0 +1,5 @@
+# Configuration of the reference documentation check (tools/docrefs.py).
+repository = "openclaw-knowledge-plugin"
+doc_roots = ["docs"]
+index = "docs/reference-index.json"
+exclude = ["dist", "dist-test", "coverage"]

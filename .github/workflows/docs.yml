@@ -1,0 +1,31 @@
+name: Docs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/*.md"
+      - "docs/**"
+      - "src/**"
+      - "docrefs.toml"
+      - "tools/docrefs.py"
+  pull_request:
+    branches: [main]
+    paths:
+      - "**/*.md"
+      - "docs/**"
+      - "src/**"
+      - "docrefs.toml"
+      - "tools/docrefs.py"
+
+permissions:
+  contents: read
+
+jobs:
+  docrefs:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check reference documentation against code markers
+        run: python3 tools/docrefs.py check
