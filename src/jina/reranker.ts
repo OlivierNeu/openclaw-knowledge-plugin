@@ -55,6 +55,7 @@ export interface RerankParams {
   rpmMonitor?: RpmMonitor;
 }
 
+// docref: openclaw-knowledge-plugin#router.jina
 /**
  * Rerank `documents` against `query` and return the new ordering.
  *

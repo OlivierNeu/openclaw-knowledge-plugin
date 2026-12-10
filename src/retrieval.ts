@@ -443,6 +443,7 @@ export type SettledSource =
   | { status: "rejected"; request: SourceRequest; reason: unknown }
   | { status: "pending"; request: SourceRequest };
 
+// docref: openclaw-knowledge-plugin#retrieval.budget
 /**
  * Wait for every launched source, or until `deadlineMs` (epoch ms) passes,
  * whichever comes first. Sources still running at the deadline are reported

@@ -111,6 +111,7 @@ function textResult(text: string, details: Record<string, unknown>): ToolResult 
   return { content: [{ type: "text", text }], details };
 }
 
+// docref: openclaw-knowledge-plugin#tool.knowledge-search
 /** Build the concrete tool bound to one agent / session context. */
 export function createKnowledgeSearchTool(deps: KnowledgeToolDeps, toolCtx: KnowledgeToolContext) {
   return {

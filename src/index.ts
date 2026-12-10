@@ -338,6 +338,7 @@ function emitTiming(
   emitEvent(logger, event);
 }
 
+// docref: openclaw-knowledge-plugin#hook.before-prompt-build
 /**
  * Build the `before_prompt_build` handler bound to a specific plugin state.
  * Kept as a pure factory so the handler can be unit-tested with fake deps.

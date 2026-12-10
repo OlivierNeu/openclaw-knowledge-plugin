@@ -293,6 +293,7 @@ function classifyRejectionReason(reason: string | undefined): ProvenanceEmitFail
   return "rejected";
 }
 
+// docref: openclaw-knowledge-plugin#provenance.events
 /**
  * Emit the turn's reports. Every guard degrades to SILENCE (a missing SDK
  * function, a missing runId, a gateway rejection) — provenance must never

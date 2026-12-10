@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "repository": "openclaw-knowledge-plugin",
+  "elements": [
+    {
+      "id": "openclaw-knowledge-plugin#control-plane.policy",
+      "title": "Control plane and resolution of the policy in force for a turn",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/control-plane.ts",
+        "src/policy.ts"
+      ],
+      "composed_of": []
+    },
+    {
+      "id": "openclaw-knowledge-plugin#hook.before-prompt-build",
+      "title": "Handler that adds knowledge to the user message before the prompt is built",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/index.ts"
+      ],
+      "composed_of": []
+    },
+    {
+      "id": "openclaw-knowledge-plugin#provenance.events",
+      "title": "Report of the sources and documents used for a turn",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/provenance.ts"
+      ],
+      "composed_of": []
+    },
+    {
+      "id": "openclaw-knowledge-plugin#retrieval.budget",
+      "title": "Parallel source queries under a time budget, with partial success",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/retrieval.ts"
+      ],
+      "composed_of": []
+    },
+    {
+      "id": "openclaw-knowledge-plugin#router.jina",
+      "title": "Routing decision and re-ordering of passages",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/jina/reranker.ts",
+        "src/router/index.ts"
+      ],
+      "composed_of": []
+    },
+    {
+      "id": "openclaw-knowledge-plugin#source.lightrag",
+      "title": "Knowledge graph query through LightRAG",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/lightrag.ts"
+      ],
+      "composed_of": []
+    },
+    {
+      "id": "openclaw-knowledge-plugin#source.pgvector",
+      "title": "Vector search on document passages, with the embedding of the question",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/embeddings.ts",
+        "src/pgvector.ts"
+      ],
+      "composed_of": []
+    },
+    {
+      "id": "openclaw-knowledge-plugin#tool.knowledge-search",
+      "title": "On-demand search tool offered to the agent",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/tool.ts"
+      ],
+      "composed_of": []
+    }
+  ]
+}

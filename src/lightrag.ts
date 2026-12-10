@@ -109,6 +109,7 @@ export function parseLightRAGReferences(raw: unknown): LightRAGReference[] {
   return out;
 }
 
+// docref: openclaw-knowledge-plugin#source.lightrag
 /**
  * Query a LightRAG server for context relevant to `query`.
  *

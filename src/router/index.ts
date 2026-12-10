@@ -107,6 +107,7 @@ export interface RouterRuntimeContext {
 
 const FALLBACK: Route = "ALL";
 
+// docref: openclaw-knowledge-plugin#router.jina
 /**
  * Decide the route for one user turn.
  *

@@ -341,6 +341,7 @@ interface GatewayRespond {
   (ok: boolean, payload?: unknown, error?: { code: string; message: string }): void;
 }
 
+// docref: openclaw-knowledge-plugin#control-plane.policy
 /**
  * Register every control-plane surface the host supports. Each surface is
  * independent and wrapped so a failure never blocks the retrieval hook.
